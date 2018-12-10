@@ -9,4 +9,4 @@
 
 **Setup and Guides**
 * [Flutter](https://github.com/papergallery/comic_lang_test/wiki/Flutter)
-* [Dart](https://github.com/papergallery/comic_lang_test/wiki/Flutter)
+* [Dart](https://github.com/papergallery/comic_lang_test/wiki/Dart)
