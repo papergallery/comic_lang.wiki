@@ -3,5 +3,6 @@
 Установить плагин Flutter в Android Studio: `File/Settings/Plugins/Flutter`  
 ***
 
-## Guides
- 
+## Guides  
+[Flutter Урок 1. Flutter первое приложение Hello World](https://www.youtube.com/watch?v=NX-5aoTyUv8&t)  
+[Flutter Урок 2. StatelessWidget и StatefulWidget](https://www.youtube.com/watch?v=econq3I_H9Y)  
