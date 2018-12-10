@@ -4,7 +4,6 @@ $ Разведка лицензий у росскийских изданий:
   3) XL Media (https://vk.com/xlmedia)
   
 & Разработка уникального material design на основе динамического комикса. https://material.io/
-
   Программы для создания комисков и специальных шрифтов
   ComicStripIt (https://4pda.ru/forum/index.php?showtopic=306657)
   Шрифты под комиксы (https://www.dafont.com/theme.php?cat=102)
