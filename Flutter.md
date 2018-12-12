@@ -4,6 +4,8 @@
 ***
 
 ## Guides  
+[Flutter guide Setup](https://www.youtube.com/watch?v=St9niLXwZeo&t)
+
 [Flutter Урок 1. Flutter первое приложение Hello World](https://www.youtube.com/watch?v=NX-5aoTyUv8&t)  
 [Flutter Урок 2. StatelessWidget и StatefulWidget](https://www.youtube.com/watch?v=econq3I_H9Y)  
 [Flutter Урок 3. ListView бесконечный прокручиваемый список](https://www.youtube.com/watch?v=5Uo1aD0Ia2M&t)  
