@@ -7,8 +7,8 @@ _**$**_ Разведка лицензий у росскийских издани
 _**&**_ Разработка уникального [material design](https://material.io/) на основе динамического комикса. 
   
   Программы для создания комисков и специальных шрифтов:  
-*   [ComicStripIt](https://4pda.ru/forum/index.php?showtopic=306657)  
-*   [Шрифты под комиксы](https://www.dafont.com/theme.php?cat=102)
+`*   [ComicStripIt](https://4pda.ru/forum/index.php?showtopic=306657)  `
+`*   [Шрифты под комиксы](https://www.dafont.com/theme.php?cat=102)`
 ***
 _**@**_ Создание облачного хранилища данных для архива комиксов 
 
