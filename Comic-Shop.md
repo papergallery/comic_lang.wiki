@@ -20,11 +20,14 @@ _**@**_ Настройка клиет-серверной части прилож
 *   [Хранение данных. Preferences](https://startandroid.ru/ru/uroki/vse-uroki-spiskom/73-urok-33-hranenie-dannyh-preferences.html)
 ***
 _**#**_ Создание LinearLayout и ListView для группировки комиксов по разделам, жанрам и возрастам  
+
  _Flutter:_
 *   [ListView class](https://docs.flutter.io/flutter/widgets/ListView-class.html)  
 *   [ExpansionTile](https://flutter.io/docs/catalog/samples/expansion-tile-sample)  
 *   [Working with long lists](https://flutter.io/docs/cookbook/lists/long-lists)  
 *   [LinearLayout in Flutter](https://proandroiddev.com/flutter-for-android-developers-how-to-design-linearlayout-in-flutter-5d819c0ddf1a)
+
+ _Android Studio:_
 ***
 _**#**_ Меню краткого описания комикса до его скачивания. Оценки, издатель, релиз, кол-во страниц и т.д
 
