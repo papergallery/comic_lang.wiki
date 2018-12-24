@@ -1,8 +1,12 @@
 ***
 _**#**_ Разработка Reader читающего изображения и pdf-файлы отдельными страницами  
 
+ _Flutter:_
   [Flutter .pdf reader](https://pub.dartlang.org/packages/flutter_pdf_viewer)  
   [Flutter Photo View](https://pub.dartlang.org/packages/photo_view)  
+
+ _Android Studio:_  
+*
 ***
 _**#**_ Функция замены диалогового окна с иностранного на родной путем замены изображения  
 ***
