@@ -19,7 +19,7 @@ _**@**_ Настройка клиет-серверной части прилож
 *   [Размещение файлов во внешнем хранилище](https://metanit.com/java/android/13.2.php)  
 *   [Хранение данных. Preferences](https://startandroid.ru/ru/uroki/vse-uroki-spiskom/73-urok-33-hranenie-dannyh-preferences.html)
 ***
-_**#**_ Создание LinearLayout и ListView для группировки комиксов по разделам, жанрам и возрастам
+_**#**_ Создание LinearLayout и ListView для группировки комиксов по разделам, жанрам и возрастам  
 ** Flutter: **
 *   [ListView class](https://docs.flutter.io/flutter/widgets/ListView-class.html)  
 *   [ExpansionTile](https://flutter.io/docs/catalog/samples/expansion-tile-sample)  
