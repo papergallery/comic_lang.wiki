@@ -1,14 +1,14 @@
 ***
-_**$**_ Разведка лицензий у росскийских изданий:   
+_**$**_ Разведка лицензий у российских изданий:   
 *   [Истари Комикс](https://vk.com/istaricomics) 
 *   [Азбука](https://vk.com/azbooka_graphic_novels)
 *   [XL Media](https://vk.com/xlmedia)
 ***
 _**&**_ Разработка уникального [material design](https://material.io/) на основе динамического комикса. 
   
-  Программы для создания комисков и специальных шрифтов:  
-`*   [ComicStripIt](https://4pda.ru/forum/index.php?showtopic=306657)  `
-`*   [Шрифты под комиксы](https://www.dafont.com/theme.php?cat=102)`
+  Программы для создания комиксов и специальных шрифтов:  
+*   [ComicStripIt](https://4pda.ru/forum/index.php?showtopic=306657)  
+*   [Шрифты под комиксы](https://www.dafont.com/theme.php?cat=102)
 ***
 _**@**_ Создание облачного хранилища данных для архива комиксов 
 
