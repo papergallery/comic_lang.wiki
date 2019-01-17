@@ -28,7 +28,7 @@ _**#**_ Создание LinearLayout и ListView для группировки 
 *   [LinearLayout in Flutter](https://proandroiddev.com/flutter-for-android-developers-how-to-design-linearlayout-in-flutter-5d819c0ddf1a)
 
  _Android Studio:_
-*
+*   [Layout подобный этому](https://github.com/bookdash/bookdash-android-app)
 ***
 _**#**_ Меню краткого описания комикса до его скачивания. Оценки, издатель, релиз, кол-во страниц и т.д
 
@@ -37,5 +37,5 @@ _**#**_ Меню краткого описания комикса до его с
 *   [Sqlite](http://qaru.site/questions/16044282/sqlite-in-flutter-how-database-assets-work), как работают базы данных
 
  _Android Studio:_
-*
+*   [Описание подобное этому](https://github.com/bookdash/bookdash-android-app)
 ***
