@@ -18,6 +18,10 @@ _**@**_ Настройка клиет-серверной части прилож
 
 *   [Размещение файлов во внешнем хранилище](https://metanit.com/java/android/13.2.php)  
 *   [Хранение данных. Preferences](https://startandroid.ru/ru/uroki/vse-uroki-spiskom/73-urok-33-hranenie-dannyh-preferences.html)
+
+***
+_**#**_ Система встроенных покупок Google Play \ AppStore 
+
 ***
 _**#**_ Создание LinearLayout и ListView для группировки комиксов по разделам, жанрам и возрастам  
 
@@ -29,6 +33,7 @@ _**#**_ Создание LinearLayout и ListView для группировки 
 
  _Android Studio:_
 *   [Layout подобный этому](https://github.com/bookdash/bookdash-android-app)
+*   [Retrofit Android](https://github.com/square/retrofit)
 ***
 _**#**_ Меню краткого описания комикса до его скачивания. Оценки, издатель, релиз, кол-во страниц и т.д
 
