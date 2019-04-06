@@ -7,7 +7,7 @@ _**#**_ Разработка Reader читающего изображения и
 
  _Android Studio:_
 [Android create .pdf reader](https://android-tools.ru/coding/rabota-s-pdf-chtenie-pdf-fajlov/) 
-*
+
 ***
 _**#**_ Функция замены диалогового окна с иностранного на родной путем замены текста из базы  
 ***
