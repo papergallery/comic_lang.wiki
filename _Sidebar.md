@@ -8,6 +8,7 @@
 * [Settings](https://github.com/papergallery/comic_lang/wiki/Settings)
 
 **Setup and Guides**
+* [JSON]
 * [Android Studio](https://github.com/papergallery/comic_lang/wiki/android-studio)
 
 **Archive**
