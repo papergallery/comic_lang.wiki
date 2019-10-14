@@ -1,6 +1,7 @@
 **[About comic_lang](https://github.com/papergallery/comic_lang/wiki)**  
 
 **To Do** 
+* [Information on tasks from the Charter](https://github.com/papergallery/comic_lang/wiki/Charter-info)
 * [Comic Shop](https://github.com/papergallery/comic_lang/wiki/Comic-Shop)
 * [Reader](https://github.com/papergallery/comic_lang/wiki/Reader)
 * [Vocabulary](https://github.com/papergallery/comic_lang/wiki/Vocabulary)
